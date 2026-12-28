@@ -1,0 +1,111 @@
+{
+  "background_color": "#171817",
+  "categories": [
+    "music",
+    "entertainment"
+  ],
+  "description": "VIBEIFY \u2014 Feel the Music. Free music streaming: Bollywood, Punjabi and English songs in HD with synced lyrics, smart recommendations and playlists.",
+  "dir": "ltr",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "192x192",
+      "src": "icons/icon-192.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "512x512",
+      "src": "icons/icon-512.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "512x512",
+      "src": "icons/icon-maskable-512.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "any",
+      "src": "favicon.svg",
+      "type": "image/svg+xml"
+    }
+  ],
+  "id": "/vibeify-cinematic/",
+  "lang": "en-IN",
+  "name": "VIBEIFY \u2014 FEEL THE MUSIC.",
+  "orientation": "portrait",
+  "scope": "/vibeify-cinematic/",
+  "short_name": "VIBEIFY",
+  "shortcuts": [
+    {
+      "description": "Search songs, albums and artists",
+      "icons": [
+        {
+          "sizes": "192x192",
+          "src": "icons/icon-192.png",
+          "type": "image/png"
+        }
+      ],
+      "name": "Search songs",
+      "short_name": "Search",
+      "url": "./#/search"
+    },
+    {
+      "description": "Trending, new releases and moods",
+      "icons": [
+        {
+          "sizes": "192x192",
+          "src": "icons/icon-192.png",
+          "type": "image/png"
+        }
+      ],
+      "name": "Explore trending",
+      "short_name": "Explore",
+      "url": "./#/explore"
+    },
+    {
+      "description": "Music for every mood",
+      "icons": [
+        {
+          "sizes": "192x192",
+          "src": "icons/icon-192.png",
+          "type": "image/png"
+        }
+      ],
+      "name": "Discover Your Vibe",
+      "short_name": "Vibe",
+      "url": "./#/vibe"
+    },
+    {
+      "description": "Liked songs and playlists",
+      "icons": [
+        {
+          "sizes": "192x192",
+          "src": "icons/icon-192.png",
+          "type": "image/png"
+        }
+      ],
+      "name": "Your Library",
+      "short_name": "Library",
+      "url": "./#/library"
+    }
+  ],
+  "start_url": "/vibeify-cinematic/",
+  "theme_color": "#171817",
+  "screenshots": [
+    {
+      "src": "og-cover.png",
+      "sizes": "1200x630",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "VIBEIFY \u2014 Feel the Music. Free music streaming."
+    }
+  ]
+}
